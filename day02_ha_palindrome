@@ -1,0 +1,25 @@
+function palindrome () {
+
+    let originalnumber = 1331;
+    let number = originalnumber;
+    let reversednumber = 0;
+
+    if (originalnumber < 0) {
+        console.log("The number is not palindrome");
+    }else {
+        while (number > 0) {
+            let remainder = number %10; // get the last digit // 121/10 = 1                         
+            reversednumber = (reversednumber * 10) + remainder; // 0*10 + 1 = 1 // 1*10 + 2 = 12 // 12*10 + 1 = 121
+            number = Math.floor(number/10);// 121/10 = 12 // 12/10 = 1 // 1/10 = 0
+            
+        }
+        if (originalnumber === reversednumber) {
+            console.log("The number is palindrome");
+        } else {
+            console.log("The number is not palindrome");
+        }
+    }
+
+}
+
+palindrome();
