@@ -1,0 +1,21 @@
+// datatypes 
+//String
+let Name = "Testleaf"
+console.log(Name);
+console.log(typeof Name);
+//number
+let marks = 89.9;
+console.log(marks);
+console.log(typeof marks);
+//Boolean
+let isPassed = true;
+console.log(isPassed);
+console.log(typeof isPassed);
+//null
+let data = null;
+console.log(data);
+console.log(typeof data);
+//undefined
+let result;
+console.log(result);
+console.log(typeof result);
