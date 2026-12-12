@@ -32,13 +32,13 @@ test("Verify the valid and Invalid login functionality",async({page}) =>{
 
     await expect(page.getByText("Verify Your Identity")).toBeVisible();
 
-    await page.waitForTimeout(15000);
+    await page.waitForTimeout(10000);
 
     await expect(page.getByRole("button",{name:"Verify"})).toBeVisible();
 
     await page.getByRole("button",{name:"Verify"}).click();
 
-    await page.waitForTimeout(12000);
+    await page.waitForTimeout(10000);
 
     await expect(page.getByText("Welcome")).toBeVisible();
 
